@@ -1,0 +1,56 @@
+#################################
+# .NET BACKEND IGNORE
+#################################
+
+# Build folders
+**/bin/
+**/obj/
+
+# User-specific files
+**/*.user
+**/*.rsuser
+**/*.suo
+**/*.userosscache
+
+# Logs
+**/*.log
+
+# Secret config (DO NOT COMMIT)
+**/appsettings.Development.json
+**/appsettings.Local.json
+
+# Optional: ignore all appsettings EXCEPT main one
+# Remove if you want to commit appsettings.json
+**/appsettings.json
+
+
+#################################
+# REACT FRONTEND IGNORE
+#################################
+
+# Dependencies
+**/node_modules/
+
+# Build output
+**/build/
+
+# Environment variables (VERY IMPORTANT)
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+**/.env.test
+
+
+#################################
+# OPERATING SYSTEM FILES
+#################################
+.DS_Store
+Thumbs.db
+
+
+#################################
+# EDITOR FILES
+#################################
+.vscode/
+.idea/

@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\infrastructure\\mongodbsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\infrastructure\\mongodbsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\infrastructure\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\infrastructure\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\infrastructure\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\infrastructure\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|c:\\users\\vaibhav.indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D10CA92-EB48-4B7B-B0D1-4123DE8897A1}|private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.csproj|solutionrelative:private_chat_application_dotnet_backend\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Models\\User.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:46:55.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:04:01.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:56:41.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Program.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Program.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Program.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAF4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:04:23.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:23:15.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Services\\ChatService.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\ChatService.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Services\\ChatService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAtwFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:42:20.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "private_chat_application_dotnet_backend.http",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.http",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.http",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.http",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-08T16:15:02.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MongoDbSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Infrastructure\\MongoDbSetting.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Infrastructure\\MongoDbSetting.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Infrastructure\\MongoDbSetting.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Infrastructure\\MongoDbSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:48:14.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\appsettings.json",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\appsettings.json",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-08T12:21:59.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Models\\Message.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:58:30.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CloudinarySettings.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Infrastructure\\CloudinarySettings.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Infrastructure\\CloudinarySettings.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Infrastructure\\CloudinarySettings.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Infrastructure\\CloudinarySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:08:51.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Infrastructure\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Infrastructure\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Infrastructure\\JwtSettings.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Infrastructure\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:08:53.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Models\\Dtos.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Models\\Dtos.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Models\\Dtos.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Models\\Dtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:48:41.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CloudinaryService.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\CloudinaryService.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Services\\CloudinaryService.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\CloudinaryService.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Services\\CloudinaryService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:42:13.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:43:09.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\UserService.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Services\\UserService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:41:03.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\JwtService.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:42:02.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\OtpService.cs",
+              "RelativeDocumentMoniker": "private_chat_application_dotnet_backend\\Services\\OtpService.cs",
+              "ToolTip": "C:\\Users\\Vaibhav.Indure\\source\\repos\\private_chat_application_dotnet_backend\\private_chat_application_dotnet_backend\\Services\\OtpService.cs",
+              "RelativeToolTip": "private_chat_application_dotnet_backend\\Services\\OtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:41:57.915Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
